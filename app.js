@@ -1,0 +1,1 @@
+console.log("Halo Dunia, Saya Siap Jadi Programer!!")
